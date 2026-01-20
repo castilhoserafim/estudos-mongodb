@@ -1,0 +1,34 @@
+[{
+  "_id": {
+    "$oid": "696fd8af1c3f776d6f05f455"
+  },
+  "nome": "Wesley Castilho",
+  "email": "wesley.castilho@gmail.com",
+  "idade": 21,
+  "data_nascimento": "2005-14-06",
+  "viagens": 5,
+  "interesses": [
+    "kart",
+    "futebol",
+    "video game",
+    "academia",
+    "comer"
+  ]
+},
+{
+  "_id": {
+    "$oid": "696fe4acd85fc5fda26c81cd"
+  },
+  "nome": "Castilho Wesley",
+  "email": "wesley.castilho@gmail.com",
+  "idade": 21,
+  "data_nascimento": "2005-14-06",
+  "viagens": 5,
+  "interesses": [
+    "kart",
+    "futebol",
+    "video game",
+    "academia",
+    "comer"
+  ]
+}]
